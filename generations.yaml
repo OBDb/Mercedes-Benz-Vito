@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+
+generations:
+  - name: "Second Generation (W639)"
+    start_year: 2003
+    end_year: 2014
+    description: "Mid-size van with OM646 and OM651 four-cylinder and OM642 V6 diesels."
+  - name: "Third Generation (W447)"
+    start_year: 2014
+    end_year: null
+    description: "Mid-size van sold beside the V-Class, with OM622, OM651 and OM654 diesels, front- or rear-wheel drive, and the electric eVito."
